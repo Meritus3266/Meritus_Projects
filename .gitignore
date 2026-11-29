@@ -1,0 +1,26 @@
+# Secrets. Only the .env.example files are committed.
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Archives (the zips you share contain .env files)
+*.zip
+
+# Editors, OS, logs
+.DS_Store
+.idea/
+.vscode/
+*.log
